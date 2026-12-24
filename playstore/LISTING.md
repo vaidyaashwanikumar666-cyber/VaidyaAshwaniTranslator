@@ -1,13 +1,13 @@
 # Play Store Listing – English (en-IN)
 
 ## App name (max 30)
-Vaidya Ashwani Call Translator
+Ankush Ayurveda
 
 ## Short description (max 80)
 Live video & voice call translator – 22 Indian + 120 world languages, PDF record
 
 ## Full description (max 4000)
-Vaidya Ashwani Live Call Translator lets you talk to anyone in your own language.
+Ankush Ayurveda lets you talk to anyone in your own language.
 
 Speak in Hindi, and the other person hears you in Tamil, Bengali, English, Arabic or any other language. When they reply in their language, you hear it in Hindi. It works live, during the call.
 

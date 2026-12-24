@@ -2,7 +2,7 @@
 
 OTP SMS bhejne ke liye Google ki **Firebase Phone Authentication** service use hoti hai. Ye setup ek baar karna hai, aur lagbhag 10 minute lagte hain.
 
-1. https://console.firebase.google.com kholein → **Add project** → naam: `Vaidya Ashwani Translator` → Google Analytics **off** → **Create project**
+1. https://console.firebase.google.com kholein → **Add project** → naam: `Ankush Ayurveda` → Google Analytics **off** → **Create project**
 2. Left menu me **Build → Authentication → Get started** → **Sign-in method** tab → **Phone** → **Enable** → Save
 3. **Authentication → Settings → Authorized domains → Add domain** → ye do domain jodein:
    - `vaidyaashwanikumar666-cyber.github.io`

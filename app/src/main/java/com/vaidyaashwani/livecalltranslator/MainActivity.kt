@@ -28,7 +28,7 @@ import androidx.webkit.WebViewAssetLoader
 import org.json.JSONObject
 
 /**
- * Vaidya Ashwani Live Call Translator.
+ * Ankush Ayurveda.
  * App ka poora design web/ folder (HTML/CSS/JS) me hai, jo APK ke andar assets me aata hai
  * aur https://appassets.androidplatform.net/assets/index.html par khulta hai (secure origin,
  * isliye camera/mic/WebRTC kaam karte hain). Bolna/sunna/file save native Android se hota hai

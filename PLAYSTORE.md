@@ -1,4 +1,4 @@
-# 🏪 Play Store Launch Guide – Vaidya Ashwani Live Call Translator
+# 🏪 Play Store Launch Guide – Ankush Ayurveda
 
 Har step ke jawab yahan likhe hain. Play Console me bas copy-paste karte jaayein.
 
@@ -18,7 +18,7 @@ https://play.google.com/console → **Personal** account → $25 (ek baar) → A
 
 ## Step 2 – App banayein
 **Home → Create app**:
-- App name: `Vaidya Ashwani Call Translator` (Play Store me 30 akshar ki limit hai; phone par poora naam dikhega)
+- App name: `Ankush Ayurveda`
 - Default language: English (India) – en-IN
 - App or game: **App** · Free or paid: **Free**
 - Teeno declarations par tick karein → **Create app**

@@ -1,5 +1,5 @@
 /* =====================================================================
-   Vaidya Ashwani Live Call Translator – Admin + Patients
+   Ankush Ayurveda – Admin + Patients
    - Sirf Admin login ke baad "Patients" section dikhta hai
    - Password code me kabhi plain text me nahi: sirf SHA-256 hash
    - Patient data phone me AES-GCM se encrypted (key = admin password se bani)

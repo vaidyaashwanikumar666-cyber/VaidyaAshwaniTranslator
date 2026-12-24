@@ -1,4 +1,4 @@
-# Vaidya Ashwani Live Call Translator
+# Ankush Ayurveda
 
 Aap Hindi me boliye, saamne wala apni bhasha me sunega. Wo apni bhasha me bolega, aap Hindi me sunenge.
 

@@ -1,5 +1,5 @@
 /* =====================================================================
-   Vaidya Ashwani Live Call Translator  –  app.js
+   Ankush Ayurveda  –  app.js
    - App-to-app Video / Voice call (WebRTC via PeerJS), Call ID = mobile number
    - Live speech recognition -> translation -> voice (TTS) in listener's language
    - Speaker Translator mode for WhatsApp / SIM calls on speaker
@@ -8,7 +8,7 @@
    ===================================================================== */
 'use strict';
 
-const APP_NAME = 'Vaidya Ashwani Live Call Translator';
+const APP_NAME = 'Ankush Ayurveda';
 const ID_PREFIX = 'vaidya-ashwani-lct-';
 // GitHub repo (yahi se web link aur APK download link bante hain)
 const GH_OWNER = 'vaidyaashwanikumar666-cyber';
@@ -735,7 +735,7 @@ function fileBase(s) {
   const d = new Date(s.startedAt);
   const p = (n) => String(n).padStart(2, '0');
   const stamp = `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}_${p(d.getHours())}${p(d.getMinutes())}`;
-  return `VaidyaAshwani_Call_${(s.them?.name || s.them?.number || 'conversation').replace(/[^\wऀ-ॿ]+/g, '_')}_${stamp}`;
+  return `AnkushAyurveda_Call_${(s.them?.name || s.them?.number || 'conversation').replace(/[^\wऀ-ॿ]+/g, '_')}_${stamp}`;
 }
 
 /* ------------------------- PDF ------------------------- */
@@ -1057,7 +1057,7 @@ function bind() {
   $('historyList').addEventListener('click', onHistoryClick);
   $('btnTestVoice').onclick = async () => {
     const l = S.profile?.lang || 'hi-IN';
-    const t = await translate('Namaste, main Vaidya Ashwani Live Call Translator hoon.', 'hi-IN', l);
+    const t = await translate('Namaste, main Ankush Ayurveda app hoon.', 'hi-IN', l);
     TTS.enabled = true; TTS.speak(t, l);
   };
   $('optOrigVol').addEventListener('input', () => { S.settings.origVol = +$('optOrigVol').value; remoteVolume(TTS.busy); });

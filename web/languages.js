@@ -1,4 +1,4 @@
-/* Vaidya Ashwani Live Call Translator – Language list
+/* Ankush Ayurveda – Language list
    Format: [translateCode, "English Name – Native Name", speechLocale]
    speechLocale = unique id + speech recognition / voice locale            */
 

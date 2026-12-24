@@ -70,6 +70,6 @@ jobs:
             "🏪 **Play Store:** VaidyaAshwaniTranslator-playstore.aab ko Play Console me upload karein." \
             "$SIGNED" > notes.md
           gh release create "v$VERSION_NAME" out/* \
-            --title "Vaidya Ashwani Live Call Translator v$VERSION_NAME" \
+            --title "Ankush Ayurveda v$VERSION_NAME" \
             --notes-file notes.md \
             --latest
