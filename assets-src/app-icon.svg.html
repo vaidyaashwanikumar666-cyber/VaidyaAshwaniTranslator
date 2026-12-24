@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;background:transparent}
+svg{display:block}
+</style></head><body>
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1fb877"/><stop offset=".55" stop-color="#0b6b43"/><stop offset="1" stop-color="#053321"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".3" cy=".18" r=".7">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd37a"/><stop offset="1" stop-color="#e2962b"/>
+    </linearGradient>
+    <linearGradient id="saf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb04d"/><stop offset="1" stop-color="#ea6a0a"/>
+    </linearGradient>
+    <linearGradient id="leafA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b8f07a"/><stop offset="1" stop-color="#3fae3a"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#00190d" flood-opacity=".35"/></filter>
+  </defs>
+
+  <!-- tile -->
+  <rect x="0" y="0" width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1024" height="1024" rx="228" fill="url(#glow)"/>
+  <rect x="18" y="18" width="988" height="988" rx="212" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="6"/>
+
+  <!-- leaves + mortar (Ayurveda) -->
+  <g filter="url(#sh)">
+    <path d="M512 252 C430 210 392 140 410 70 C482 92 530 160 512 252Z" fill="url(#leafA)"/>
+    <path d="M512 252 C560 180 640 150 708 168 C690 236 610 270 512 252Z" fill="url(#leafA)"/>
+    <path d="M512 252 C470 190 440 130 440 96" stroke="#2c7d2a" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <path d="M512 252 C580 220 640 196 690 180" stroke="#2c7d2a" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <!-- pestle -->
+    <rect x="560" y="150" width="34" height="150" rx="17" transform="rotate(32 577 225)" fill="#c98a3c"/>
+    <!-- bowl -->
+    <path d="M372 262 H652 C652 338 594 382 512 382 C430 382 372 338 372 262Z" fill="url(#gold)"/>
+    <rect x="356" y="248" width="312" height="30" rx="15" fill="#f3b95a"/>
+    <path d="M470 382 H554 L566 404 H458Z" fill="#c98a3c"/>
+  </g>
+
+  <!-- translate bubbles -->
+  <g filter="url(#sh)">
+    <path d="M238 452 h228 a56 56 0 0 1 56 56 v118 a56 56 0 0 1 -56 56 h-120 l-62 52 v-52 h-46 a56 56 0 0 1 -56 -56 v-118 a56 56 0 0 1 56 -56z" fill="#ffffff"/>
+    <text x="352" y="625" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="170" font-weight="800" fill="#0b6b43">A</text>
+    <path d="M786 486 h-228 a56 56 0 0 0 -56 56 v118 a56 56 0 0 0 56 56 h120 l62 52 v-52 h46 a56 56 0 0 0 56 -56 v-118 a56 56 0 0 0 -56 -56z" fill="url(#saf)"/>
+    <text x="672" y="668" text-anchor="middle" font-family="'Noto Sans Devanagari','Lohit Devanagari','FreeSans',sans-serif" font-size="160" font-weight="700" fill="#ffffff">अ</text>
+  </g>
+
+  <!-- name -->
+  <text x="512" y="866" text-anchor="middle" font-family="'Poppins','Montserrat','DejaVu Sans',Arial,sans-serif" font-size="118" font-weight="800" fill="#ffffff" letter-spacing="1">Ankush</text>
+  <text x="512" y="948" text-anchor="middle" font-family="'Poppins','Montserrat','DejaVu Sans',Arial,sans-serif" font-size="64" font-weight="700" fill="#ffd37a" letter-spacing="14">AYURVEDA</text>
+</svg>
+</body></html>
